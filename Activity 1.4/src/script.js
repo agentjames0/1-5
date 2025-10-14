@@ -9,11 +9,15 @@ console.log(THREE)
 // Scene
 const scene = new THREE.Scene()
 
-// Object - Red Cube
-const geometry = new THREE.TorusGeometry(1, 0.4, 16, 100) // radius, tube, radialSegments, tubularSegments
-const material = new THREE.MeshBasicMaterial({ color: 'yellow' })
-const mesh = new THREE.Mesh(geometry, material)
-scene.add(mesh)
+// Object - Cone
+const geometry = new THREE.ConeGeometry(
+  1,    // radius of the base
+  2,    // height
+  32    // radial segments (smoothness)
+);
+const material = new THREE.MeshBasicMaterial({ color: 'yellow' });
+const mesh = new THREE.Mesh(geometry, material);
+scene.add(mesh);
 
 // Size sa shape og background 
 const sizes = {
