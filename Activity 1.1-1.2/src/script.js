@@ -6,8 +6,9 @@ console.log(THREE)
 // Scene
 const scene = new THREE.Scene()
 
-const geometry = new THREE.ConeGeometry(1, 2, 32) // radius, height, radialSegments
-const material = new THREE.MeshBasicMaterial({ color: 'blue' })
+// Pyramid shape (a cone with 4 sides)
+const geometry = new THREE.ConeGeometry(1, 2, 4) // radius, height, 4 sides for pyramid
+const material = new THREE.MeshBasicMaterial({ color: 0x90ee90 })
 const mesh = new THREE.Mesh(geometry, material)
 scene.add(mesh)
 
